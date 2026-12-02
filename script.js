@@ -560,7 +560,11 @@ document.getElementById("wishlist-items").addEventListener("click", event => {
   if (product) openProduct(product.dataset.product);
 });
 document.getElementById("checkout-button")?.addEventListener("click", () => {
-  showToast("Checkout is a demo for now. Get in touch on WhatsApp to place your order.");
+  const message = "Hi BN Creative Hub, I would like to place an order.";
+  window.open(
+    `https://wa.me/919035463548?text=${encodeURIComponent(message)}`,
+    "_blank"
+  );
 });
 document.getElementById("cart-open").addEventListener("click", () => openPanel(cartPanel));
 document.getElementById("wishlist-open").addEventListener("click", () => openPanel(wishlistPanel));
